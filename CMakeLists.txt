@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.20)
+project(memory_allocator)
+add_library(allocators INTERFACE)
+target_include_directories(allocators INTERFACE include/)
+target_compile_features(allocators INTERFACE cxx_std_20)
+target_compile_options(allocators INTERFACE -Wall -Wextra -Wpedantic)
