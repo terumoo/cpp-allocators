@@ -1,2 +1,0 @@
-/mnt/d/projects/memory-allocator/build/CMakeFiles/edit_cache.dir
-/mnt/d/projects/memory-allocator/build/CMakeFiles/rebuild_cache.dir
